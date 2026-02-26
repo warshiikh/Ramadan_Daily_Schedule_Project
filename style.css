@@ -1,0 +1,52 @@
+body {
+    background-color: #001f3f; /* Dark Blue [cite: 19] */
+    color: #f1f1f1;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.container { width: 100%; max-width: 750px; }
+
+header h1 { color: #ffd700; text-align: center; } /* Gold [cite: 19] */
+
+#date-display{
+    text-align: center;
+}
+/* Card-style Form */
+.form-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.input-group { display: flex; gap: 10px; margin-bottom: 15px; flex-wrap: wrap; }
+
+.input-group input, .input-group select {
+    flex: 1; min-width: 120px; padding: 10px; border-radius: 5px; border: 1px solid #ddd;
+}
+
+#add-btn {
+    width: 100%; background-color: #2e7d32; /* Green [cite: 19] */
+    color: white; border: none; padding: 12px; border-radius: 5px;
+    cursor: pointer; font-weight: bold; transition: 0.3s; /* Hover effect [cite: 20] */
+}
+
+#add-btn:hover { background-color: #1b5e20; }
+
+/* Table Styling */
+.table-container { background: white; border-radius: 10px; padding: 10px; color: #333; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid #eee; }
+.completed-text { text-decoration: line-through; color: gray; } /* [cite: 9] */
+
+.badge {
+    background: #001f3f; color: #ffd700; padding: 3px 8px;
+    border-radius: 4px; font-size: 11px;
+}
+
+.delete-btn { background: #ff4136; color: white; border: none; padding: 5px 10px; cursor: pointer; }
